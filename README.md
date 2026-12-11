@@ -4,4 +4,8 @@ A tiny made-up coffee shop page, inspired by Neocities, built to practise HTML a
 
 Feel free to use elements or the code from this project ;]
 
+## 🍮🥄 ˚₊‧ How to View
+
+Just open up `index.html` in your browser!
+
 ![screenshot](images/screenshot.jpg)
