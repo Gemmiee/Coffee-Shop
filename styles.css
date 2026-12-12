@@ -40,11 +40,6 @@ body {
     grid-gap: 10px;
 }
 
-nav, main {
-    border: var(--CHOCO) 2px solid;
-}
-
-
 h1, h2 {
     text-align: center;
     margin: 3px;
@@ -97,6 +92,7 @@ header {
 
 
 nav {
+    border: var(--CHOCO) 2px solid;
     background-color: var(--MEDIUM-ROAST);
     border-color: var(--MEDIUM-ROAST);
 
@@ -113,7 +109,11 @@ main {
     background-size: 16px 16px;
     /* ----------------------------------------------------------------- */
 
-    border-color: var(--HAZELNUT-CHOCO);
+    border: 15px solid transparent;
+    border-image: url(images/beans.png);
+    border-image-slice: 33 ;
+    border-image-repeat: round;
+    border-image-outset: 5px;
     color: var(--CHOCO);
 
     padding: 10px;
@@ -148,19 +148,30 @@ footer {
     list-style-image: url("images/coffee.webp");
 }
 
+.link-bullets {
+    font-family: Yuyu;
+    font-size: 22px;
+    list-style-image: url("images/dumpling.gif");
+}
+
+.bagel-bullets {
+    font-family: Yuyu;
+    font-size: 22px;
+    list-style-image: url("images/bagel.gif");
+}
+
 .page-link {
     color: var(--SLIGHT-WHITE);
     opacity: 0.6;
-
 }
 
 .back-arrow {
-    color: var(--ink);
-    opacity: 0.6;
+    color: var(--HAZELNUT-CHOCO);
+    opacity: 0.8;
 }
 
 .page-link:hover, .back-arrow:hover {
-    opacity: 1
+    opacity: 1;
 }
 
 .yuyu {
