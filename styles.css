@@ -33,7 +33,7 @@ body {
 
 .container {
     display: grid;
-    grid-template-columns: max-content;
+    grid-template-columns: 150px 1fr;  /* auto for nav and 1fr for main so that main takes the remaining space*/
     max-width: 600px;
     margin: 0 auto;
     padding: 5px;
@@ -116,7 +116,7 @@ main {
     border-color: var(--HAZELNUT-CHOCO);
     color: var(--CHOCO);
 
-    padding: 5px;
+    padding: 10px;
 
     grid-row: 3 / 4;
     grid-column: 2 /3;
