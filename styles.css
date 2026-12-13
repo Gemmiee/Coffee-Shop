@@ -7,6 +7,7 @@
   --CHOCO: #493410;
   --HAZELNUT-CHOCO: #744800;
   --MEDIUM-ROAST: #392405;
+  --BG: #e1be97;
   --ink: #30250f;
 }
 
@@ -27,6 +28,9 @@
 
 /* ------------------------------------------------------------------- */
 
+html{
+    background-color: var(--site-bg);
+}
 
 body {
     background: var(--site-bg);
