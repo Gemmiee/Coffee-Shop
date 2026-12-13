@@ -142,21 +142,23 @@ footer {
 }
 
 
-.list-bullets {
-    font-family: Yuyu;
-    font-size: 22px;
+.coffee-bullets {
     list-style-image: url("images/coffee.webp");
 }
 
 .link-bullets {
-    font-family: Yuyu;
-    font-size: 22px;
     list-style-image: url("images/dumpling.gif");
 }
 
+.flower-bullets {
+    list-style-image: url("images/flower.png");
+}
+
+.bean-bullets {
+    list-style-image: url("images/bean.png")
+}
+
 .bagel-bullets {
-    font-family: Yuyu;
-    font-size: 22px;
     list-style-image: url("images/bagel.gif");
 }
 
@@ -176,7 +178,7 @@ footer {
 
 .yuyu {
     font-family: Yuyu;
-    font-size: 25px;
+    font-size: 23px;
 }
 
 .hand-note {
@@ -190,16 +192,15 @@ footer {
     background-color: var(--HAZELNUT-CHOCO);
     color: var(--SLIGHT-WHITE);
 
-    list-style-image: url(images/bagel.gif);
     font-size: 13px;
-    padding: 5px 5px;
+    padding: 3px 3px;
 }
 
 .flex {
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
-    gap: 10%;
+    gap: 5%;
 }
 
 .side-image {
