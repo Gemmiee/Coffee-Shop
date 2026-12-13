@@ -21,6 +21,10 @@
     src: url("fonts/Bricolage_Grotesque/BricolageGrotesque-VariableFont_opsz\,wdth\,wght.ttf");
 }
 
+@view-transition {
+    navigation: auto;       /* this is important so that switching between pages is smoother and not flashing */
+}
+
 
 /* ------------------------------------------------------------------- */
 
