@@ -28,12 +28,8 @@
 
 /* ------------------------------------------------------------------- */
 
-html{
-    background-color: var(--BG);
-}
-
 body {
-    background: var(--site-bg);
+    background: var(--BG) var(--site-bg);
     font-family: Lato;
     color: var(--SLIGHT-WHITE);
 }
